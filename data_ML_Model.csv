@@ -1,0 +1,1001 @@
+Temperature,Current,Status
+26,11,Normal
+23,12,Warning
+32,10,Warning
+34,10,Out of Range
+30,10,Normal
+27,10,Normal
+32,10,Warning
+24,10,Normal
+26,10,Normal
+29,11,Normal
+22,12,Warning
+26,10,Normal
+30,11,Normal
+30,11,Normal
+27,12,Warning
+24,10,Normal
+23,12,Warning
+27,10,Normal
+27,11,Normal
+22,11,Normal
+25,11,Normal
+24,11,Normal
+21,12,Warning
+27,10,Normal
+31,10,Warning
+33,12,Warning
+25,10,Normal
+21,11,Out of Range
+35,10,Out of Range
+31,11,Warning
+24,12,Warning
+20,10,Out of Range
+31,12,Warning
+29,10,Normal
+25,11,Normal
+32,12,Warning
+31,10,Warning
+28,11,Normal
+20,12,Warning
+30,12,Warning
+30,10,Normal
+34,10,Out of Range
+29,10,Normal
+35,11,Out of Range
+31,10,Warning
+31,12,Warning
+35,12,Warning
+34,10,Out of Range
+33,10,Warning
+33,12,Warning
+34,11,Out of Range
+33,10,Warning
+22,10,Normal
+31,12,Warning
+26,10,Normal
+23,11,Normal
+35,12,Warning
+28,10,Normal
+22,12,Warning
+24,10,Normal
+22,10,Normal
+26,10,Normal
+24,11,Normal
+28,11,Normal
+26,12,Warning
+21,10,Out of Range
+23,10,Normal
+28,11,Normal
+31,10,Warning
+33,11,Warning
+21,10,Out of Range
+29,12,Warning
+28,10,Normal
+29,10,Normal
+24,11,Normal
+21,10,Out of Range
+23,10,Normal
+31,11,Warning
+34,12,Warning
+31,12,Warning
+26,11,Normal
+31,11,Warning
+32,11,Warning
+27,11,Normal
+34,11,Out of Range
+22,12,Warning
+33,12,Warning
+20,11,Out of Range
+23,10,Normal
+21,11,Out of Range
+27,10,Normal
+23,11,Normal
+21,11,Out of Range
+33,12,Warning
+25,10,Normal
+25,10,Normal
+29,12,Warning
+23,12,Warning
+25,12,Warning
+32,12,Warning
+34,10,Out of Range
+21,10,Out of Range
+29,11,Normal
+31,11,Warning
+21,12,Warning
+29,12,Warning
+33,12,Warning
+23,11,Normal
+33,11,Warning
+34,11,Out of Range
+35,11,Out of Range
+34,11,Out of Range
+27,11,Normal
+33,11,Warning
+26,12,Warning
+31,12,Warning
+28,12,Warning
+33,12,Warning
+27,11,Normal
+24,10,Normal
+35,11,Out of Range
+32,10,Warning
+21,12,Warning
+34,11,Out of Range
+24,12,Warning
+27,11,Normal
+29,12,Warning
+28,10,Normal
+31,10,Warning
+31,10,Warning
+31,11,Warning
+32,10,Warning
+28,11,Normal
+32,10,Warning
+34,10,Out of Range
+32,11,Warning
+20,11,Out of Range
+28,10,Normal
+26,11,Normal
+28,10,Normal
+27,11,Normal
+20,12,Warning
+31,12,Warning
+27,12,Warning
+27,12,Warning
+34,12,Warning
+30,10,Normal
+22,12,Warning
+20,12,Warning
+27,12,Warning
+22,12,Warning
+22,11,Normal
+20,10,Out of Range
+30,12,Warning
+24,12,Warning
+29,12,Warning
+26,10,Normal
+29,11,Normal
+28,10,Normal
+31,11,Warning
+26,12,Warning
+28,12,Warning
+27,10,Normal
+31,10,Warning
+21,11,Out of Range
+20,11,Out of Range
+35,10,Out of Range
+26,11,Normal
+26,10,Normal
+33,11,Warning
+27,10,Normal
+24,10,Normal
+22,10,Normal
+31,11,Warning
+27,11,Normal
+25,11,Normal
+30,10,Normal
+22,11,Normal
+20,11,Out of Range
+22,10,Normal
+24,12,Warning
+34,10,Out of Range
+33,11,Warning
+22,10,Normal
+20,12,Warning
+24,10,Normal
+29,11,Normal
+26,12,Warning
+34,11,Out of Range
+33,12,Warning
+26,12,Warning
+30,10,Normal
+28,10,Normal
+34,11,Out of Range
+34,10,Out of Range
+29,10,Normal
+29,12,Warning
+31,10,Warning
+32,12,Warning
+22,12,Warning
+34,12,Warning
+35,11,Out of Range
+26,11,Normal
+20,11,Out of Range
+23,12,Warning
+32,11,Warning
+35,11,Out of Range
+23,10,Normal
+33,11,Warning
+24,11,Normal
+26,12,Warning
+26,12,Warning
+32,12,Warning
+34,12,Warning
+30,12,Warning
+32,12,Warning
+23,11,Normal
+32,12,Warning
+35,12,Warning
+26,10,Normal
+30,11,Normal
+22,11,Normal
+25,11,Normal
+31,12,Warning
+21,12,Warning
+29,12,Warning
+32,10,Warning
+33,12,Warning
+28,10,Normal
+24,11,Normal
+25,12,Warning
+31,10,Warning
+31,10,Warning
+31,12,Warning
+31,11,Warning
+23,11,Normal
+33,11,Warning
+33,10,Warning
+30,10,Normal
+35,10,Out of Range
+29,10,Normal
+26,11,Normal
+31,12,Warning
+28,10,Normal
+26,10,Normal
+33,11,Warning
+20,12,Warning
+20,12,Warning
+28,11,Normal
+30,11,Normal
+33,12,Warning
+28,10,Normal
+23,12,Warning
+32,11,Warning
+28,10,Normal
+22,10,Normal
+26,11,Normal
+25,11,Normal
+27,11,Normal
+30,12,Warning
+28,12,Warning
+33,10,Warning
+24,11,Normal
+20,10,Out of Range
+22,10,Normal
+29,10,Normal
+31,10,Warning
+27,11,Normal
+34,10,Out of Range
+30,11,Normal
+25,11,Normal
+35,12,Warning
+35,11,Out of Range
+27,12,Warning
+28,11,Normal
+23,11,Normal
+20,11,Out of Range
+33,12,Warning
+20,12,Warning
+29,10,Normal
+23,12,Warning
+31,12,Warning
+33,12,Warning
+26,12,Warning
+21,10,Out of Range
+22,12,Warning
+20,11,Out of Range
+24,11,Normal
+20,12,Warning
+27,12,Warning
+20,11,Out of Range
+30,11,Normal
+20,10,Out of Range
+21,11,Out of Range
+21,11,Out of Range
+31,12,Warning
+25,11,Normal
+26,10,Normal
+24,11,Normal
+35,12,Warning
+20,12,Warning
+20,11,Out of Range
+22,12,Warning
+33,10,Warning
+21,10,Out of Range
+24,11,Normal
+31,11,Warning
+29,11,Normal
+35,12,Warning
+25,10,Normal
+35,10,Out of Range
+26,12,Warning
+23,10,Normal
+26,11,Normal
+30,11,Normal
+27,11,Normal
+30,10,Normal
+20,11,Out of Range
+34,12,Warning
+25,12,Warning
+27,10,Normal
+24,12,Warning
+23,12,Warning
+21,10,Out of Range
+25,11,Normal
+25,11,Normal
+30,11,Normal
+34,10,Out of Range
+35,12,Warning
+35,11,Out of Range
+20,11,Out of Range
+28,10,Normal
+31,11,Warning
+30,10,Normal
+25,12,Warning
+35,10,Out of Range
+32,10,Warning
+22,10,Normal
+23,10,Normal
+31,12,Warning
+30,12,Warning
+23,11,Normal
+22,12,Warning
+29,12,Warning
+22,11,Normal
+34,12,Warning
+22,10,Normal
+23,10,Normal
+35,11,Out of Range
+26,11,Normal
+23,11,Normal
+28,10,Normal
+20,12,Warning
+27,10,Normal
+35,11,Out of Range
+26,12,Warning
+21,12,Warning
+27,10,Normal
+20,11,Out of Range
+30,10,Normal
+31,12,Warning
+28,10,Normal
+28,10,Normal
+21,11,Out of Range
+26,11,Normal
+34,12,Warning
+33,10,Warning
+29,10,Normal
+22,10,Normal
+26,12,Warning
+31,12,Warning
+35,11,Out of Range
+29,11,Normal
+35,11,Out of Range
+28,10,Normal
+23,10,Normal
+31,11,Warning
+20,10,Out of Range
+21,11,Out of Range
+20,12,Warning
+35,11,Out of Range
+33,12,Warning
+31,10,Warning
+24,11,Normal
+24,10,Normal
+35,12,Warning
+30,12,Warning
+26,12,Warning
+28,10,Normal
+28,10,Normal
+22,10,Normal
+22,10,Normal
+35,12,Warning
+35,12,Warning
+22,11,Normal
+23,11,Normal
+27,10,Normal
+25,12,Warning
+27,12,Warning
+20,12,Warning
+27,11,Normal
+23,11,Normal
+30,12,Warning
+20,12,Warning
+27,12,Warning
+23,11,Normal
+25,12,Warning
+27,12,Warning
+23,10,Normal
+33,10,Warning
+22,11,Normal
+35,12,Warning
+33,12,Warning
+28,10,Normal
+22,11,Normal
+28,10,Normal
+32,10,Warning
+21,10,Out of Range
+35,10,Out of Range
+33,12,Warning
+21,12,Warning
+21,10,Out of Range
+25,11,Normal
+22,11,Normal
+35,11,Out of Range
+32,11,Warning
+28,10,Normal
+23,12,Warning
+20,11,Out of Range
+23,10,Normal
+20,11,Out of Range
+33,11,Warning
+24,10,Normal
+35,12,Warning
+23,12,Warning
+27,10,Normal
+35,12,Warning
+27,10,Normal
+26,10,Normal
+22,10,Normal
+20,12,Warning
+35,10,Out of Range
+20,11,Out of Range
+35,12,Warning
+31,12,Warning
+30,12,Warning
+22,12,Warning
+25,11,Normal
+26,12,Warning
+25,12,Warning
+33,10,Warning
+33,12,Warning
+25,11,Normal
+25,11,Normal
+32,11,Warning
+22,11,Normal
+25,12,Warning
+27,12,Warning
+30,11,Normal
+30,11,Normal
+21,12,Warning
+24,11,Normal
+33,10,Warning
+20,11,Out of Range
+31,11,Warning
+34,10,Out of Range
+35,10,Out of Range
+20,12,Warning
+24,12,Warning
+31,10,Warning
+32,10,Warning
+35,12,Warning
+22,11,Normal
+23,10,Normal
+22,12,Warning
+35,11,Out of Range
+20,10,Out of Range
+35,11,Out of Range
+20,12,Warning
+31,10,Warning
+31,11,Warning
+33,10,Warning
+32,11,Warning
+33,12,Warning
+24,12,Warning
+25,10,Normal
+22,11,Normal
+31,10,Warning
+28,10,Normal
+24,11,Normal
+27,11,Normal
+32,11,Warning
+20,12,Warning
+33,10,Warning
+24,10,Normal
+34,12,Warning
+22,11,Normal
+31,12,Warning
+20,12,Warning
+23,12,Warning
+34,10,Out of Range
+32,12,Warning
+24,10,Normal
+35,10,Out of Range
+26,10,Normal
+20,11,Out of Range
+35,10,Out of Range
+22,10,Normal
+35,11,Out of Range
+21,10,Out of Range
+28,12,Warning
+29,12,Warning
+34,10,Out of Range
+25,11,Normal
+29,12,Warning
+22,11,Normal
+27,11,Normal
+33,12,Warning
+27,11,Normal
+21,12,Warning
+35,11,Out of Range
+34,12,Warning
+25,10,Normal
+26,12,Warning
+21,12,Warning
+34,12,Warning
+30,12,Warning
+29,11,Normal
+21,10,Out of Range
+29,12,Warning
+20,11,Out of Range
+27,10,Normal
+20,10,Out of Range
+28,10,Normal
+30,10,Normal
+25,12,Warning
+35,12,Warning
+26,11,Normal
+32,11,Warning
+29,11,Normal
+26,10,Normal
+29,10,Normal
+22,12,Warning
+21,10,Out of Range
+28,10,Normal
+27,10,Normal
+32,11,Warning
+31,11,Warning
+29,12,Warning
+26,10,Normal
+28,10,Normal
+23,12,Warning
+32,10,Warning
+23,10,Normal
+20,11,Out of Range
+27,12,Warning
+35,12,Warning
+33,12,Warning
+35,12,Warning
+33,11,Warning
+31,11,Warning
+22,10,Normal
+26,10,Normal
+34,10,Out of Range
+31,10,Warning
+21,11,Out of Range
+21,12,Warning
+35,11,Out of Range
+26,10,Normal
+34,11,Out of Range
+25,12,Warning
+22,12,Warning
+28,11,Normal
+29,11,Normal
+34,11,Out of Range
+33,10,Warning
+32,11,Warning
+25,11,Normal
+29,11,Normal
+29,12,Warning
+25,12,Warning
+20,10,Out of Range
+23,10,Normal
+29,12,Warning
+25,12,Warning
+34,12,Warning
+25,11,Normal
+30,11,Normal
+31,12,Warning
+24,11,Normal
+20,11,Out of Range
+27,10,Normal
+24,12,Warning
+31,12,Warning
+31,11,Warning
+31,12,Warning
+24,10,Normal
+26,10,Normal
+23,10,Normal
+25,12,Warning
+32,12,Warning
+35,12,Warning
+23,12,Warning
+33,12,Warning
+34,10,Out of Range
+22,11,Normal
+26,10,Normal
+27,12,Warning
+23,10,Normal
+35,12,Warning
+32,12,Warning
+21,10,Out of Range
+31,12,Warning
+29,11,Normal
+33,12,Warning
+22,11,Normal
+20,11,Out of Range
+27,12,Warning
+34,10,Out of Range
+22,11,Normal
+31,10,Warning
+29,11,Normal
+26,12,Warning
+29,12,Warning
+24,11,Normal
+29,12,Warning
+24,11,Normal
+33,12,Warning
+26,10,Normal
+34,12,Warning
+28,10,Normal
+31,12,Warning
+24,10,Normal
+20,12,Warning
+29,10,Normal
+29,11,Normal
+20,11,Out of Range
+34,10,Out of Range
+21,12,Warning
+35,10,Out of Range
+33,12,Warning
+25,11,Normal
+35,12,Warning
+28,11,Normal
+27,12,Warning
+32,12,Warning
+24,12,Warning
+20,10,Out of Range
+35,10,Out of Range
+32,11,Warning
+26,11,Normal
+35,10,Out of Range
+34,11,Out of Range
+24,10,Normal
+25,12,Warning
+32,11,Warning
+26,11,Normal
+22,10,Normal
+31,11,Warning
+29,11,Normal
+35,12,Warning
+22,11,Normal
+24,12,Warning
+25,10,Normal
+28,11,Normal
+32,12,Warning
+33,10,Warning
+31,11,Warning
+24,10,Normal
+34,11,Out of Range
+20,10,Out of Range
+33,10,Warning
+33,12,Warning
+33,10,Warning
+23,11,Normal
+24,11,Normal
+31,12,Warning
+35,11,Out of Range
+29,11,Normal
+29,11,Normal
+35,10,Out of Range
+24,10,Normal
+26,11,Normal
+23,12,Warning
+20,10,Out of Range
+33,12,Warning
+33,11,Warning
+24,11,Normal
+26,10,Normal
+29,11,Normal
+29,10,Normal
+25,11,Normal
+24,11,Normal
+23,10,Normal
+21,10,Out of Range
+23,10,Normal
+34,11,Out of Range
+29,11,Normal
+29,12,Warning
+22,10,Normal
+29,11,Normal
+35,11,Out of Range
+20,10,Out of Range
+27,12,Warning
+24,10,Normal
+32,12,Warning
+23,11,Normal
+35,12,Warning
+27,11,Normal
+35,10,Out of Range
+26,10,Normal
+21,10,Out of Range
+20,12,Warning
+31,11,Warning
+35,10,Out of Range
+35,10,Out of Range
+30,11,Normal
+23,10,Normal
+27,11,Normal
+31,11,Warning
+21,11,Out of Range
+22,11,Normal
+31,11,Warning
+20,12,Warning
+20,10,Out of Range
+32,12,Warning
+22,10,Normal
+30,12,Warning
+24,11,Normal
+31,10,Warning
+22,10,Normal
+20,12,Warning
+20,12,Warning
+27,10,Normal
+29,12,Warning
+30,12,Warning
+31,12,Warning
+32,11,Warning
+32,11,Warning
+31,12,Warning
+34,12,Warning
+33,11,Warning
+21,11,Out of Range
+32,10,Warning
+22,10,Normal
+21,11,Out of Range
+22,12,Warning
+26,12,Warning
+20,12,Warning
+29,12,Warning
+27,10,Normal
+32,11,Warning
+29,12,Warning
+29,10,Normal
+29,12,Warning
+33,11,Warning
+21,10,Out of Range
+22,11,Normal
+28,11,Normal
+26,10,Normal
+23,10,Normal
+29,10,Normal
+24,10,Normal
+21,10,Out of Range
+32,10,Warning
+30,10,Normal
+32,12,Warning
+27,11,Normal
+23,10,Normal
+28,12,Warning
+24,12,Warning
+32,12,Warning
+28,11,Normal
+23,10,Normal
+29,12,Warning
+24,11,Normal
+28,11,Normal
+27,11,Normal
+35,12,Warning
+22,10,Normal
+20,12,Warning
+22,12,Warning
+35,10,Out of Range
+23,10,Normal
+21,10,Out of Range
+20,11,Out of Range
+26,10,Normal
+35,12,Warning
+27,10,Normal
+26,12,Warning
+33,11,Warning
+35,12,Warning
+24,12,Warning
+31,10,Warning
+20,10,Out of Range
+26,12,Warning
+32,10,Warning
+26,11,Normal
+28,11,Normal
+22,10,Normal
+28,11,Normal
+33,10,Warning
+20,12,Warning
+20,12,Warning
+33,11,Warning
+23,10,Normal
+35,10,Out of Range
+28,11,Normal
+25,12,Warning
+32,11,Warning
+30,12,Warning
+22,10,Normal
+20,12,Warning
+23,11,Normal
+31,10,Warning
+32,11,Warning
+28,11,Normal
+22,12,Warning
+31,11,Warning
+28,12,Warning
+26,10,Normal
+31,12,Warning
+33,10,Warning
+34,12,Warning
+35,11,Out of Range
+23,12,Warning
+22,12,Warning
+29,10,Normal
+34,11,Out of Range
+35,12,Warning
+24,11,Normal
+24,12,Warning
+22,12,Warning
+31,11,Warning
+28,12,Warning
+23,11,Normal
+30,12,Warning
+24,10,Normal
+23,11,Normal
+24,12,Warning
+26,12,Warning
+35,10,Out of Range
+28,11,Normal
+26,12,Warning
+32,10,Warning
+24,12,Warning
+29,11,Normal
+29,12,Warning
+26,12,Warning
+33,12,Warning
+34,12,Warning
+29,10,Normal
+24,10,Normal
+22,11,Normal
+26,10,Normal
+32,10,Warning
+30,11,Normal
+30,10,Normal
+21,10,Out of Range
+34,11,Out of Range
+31,11,Warning
+28,11,Normal
+29,12,Warning
+29,12,Warning
+31,11,Warning
+20,11,Out of Range
+32,11,Warning
+25,12,Warning
+26,12,Warning
+33,10,Warning
+32,10,Warning
+27,11,Normal
+29,12,Warning
+28,12,Warning
+21,12,Warning
+30,11,Normal
+29,10,Normal
+21,11,Out of Range
+24,10,Normal
+32,10,Warning
+24,11,Normal
+25,10,Normal
+22,10,Normal
+27,12,Warning
+35,10,Out of Range
+32,11,Warning
+20,11,Out of Range
+25,10,Normal
+23,12,Warning
+20,12,Warning
+34,10,Out of Range
+26,10,Normal
+28,11,Normal
+32,10,Warning
+23,12,Warning
+23,10,Normal
+25,11,Normal
+31,11,Warning
+34,11,Out of Range
+22,11,Normal
+32,11,Warning
+31,10,Warning
+25,10,Normal
+26,10,Normal
+30,10,Normal
+29,11,Normal
+29,12,Warning
+22,10,Normal
+26,12,Warning
+33,10,Warning
+22,10,Normal
+32,12,Warning
+32,11,Warning
+21,10,Out of Range
+31,10,Warning
+33,10,Warning
+29,12,Warning
+23,11,Normal
+31,12,Warning
+27,12,Warning
+32,11,Warning
+34,12,Warning
+28,11,Normal
+26,10,Normal
+20,11,Out of Range
+22,10,Normal
+32,12,Warning
+31,12,Warning
+33,10,Warning
+28,12,Warning
+34,11,Out of Range
+31,10,Warning
+20,12,Warning
+28,10,Normal
+27,11,Normal
+20,11,Out of Range
+25,12,Warning
+24,11,Normal
+25,10,Normal
+29,11,Normal
+31,10,Warning
+32,10,Warning
+35,11,Out of Range
+32,12,Warning
+32,11,Warning
+34,10,Out of Range
+24,10,Normal
+35,11,Out of Range
+25,12,Warning
+24,12,Warning
+30,10,Normal
+31,10,Warning
+24,12,Warning
+23,11,Normal
+22,10,Normal
+22,10,Normal
+23,12,Warning
+28,11,Normal
+21,12,Warning
+34,11,Out of Range
+28,11,Normal
+20,11,Out of Range
+33,10,Warning
+34,12,Warning
+34,12,Warning
+20,11,Out of Range
+24,10,Normal
+25,10,Normal
+25,12,Warning
+22,10,Normal
+35,10,Out of Range
+26,11,Normal
+28,10,Normal
+30,11,Normal
+31,12,Warning
+29,10,Normal
+35,12,Warning
+35,12,Warning
+27,10,Normal
+25,10,Normal
+31,12,Warning
+27,10,Normal
+31,11,Warning
+24,11,Normal
+27,10,Normal
+29,12,Warning
+31,10,Warning
+23,10,Normal
+29,12,Warning
+27,12,Warning
+29,11,Normal
+31,12,Warning
+21,11,Out of Range
+31,12,Warning
+31,10,Warning
+24,11,Normal
+28,11,Normal
+23,11,Normal
+35,10,Out of Range
+30,10,Normal
